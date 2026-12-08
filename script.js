@@ -187,7 +187,8 @@ const ACHIEVEMENTS = [
     pills: ['3rd Place', 'Algorithms', 'Mapúa MCM Cup']
   },
   {
-    id: 'dnsc-honors', rank: '1.34', art: 'img/honors/web-craft-px.png', px: true, year: '2025–Now',
+    id: 'dnsc-honors', rank: '1.34', art: 'img/schools/dnsc-building.jpg', artAlt: 'Davao del Norte State College main campus building, Panabo City',
+    gallery: [{ src: 'img/schools/dnsc-gate.jpg', cap: 'DNSC main gate · Panabo City' }], year: '2025–Now',
     title: "President's Lister (1.34 GWA) & SASS President",
     short: "President's Lister & SASS President", org: 'Davao del Norte State College',
     subtitle: 'BS Information Technology · 2nd Year (A.Y. 2026–2027)',
@@ -196,7 +197,8 @@ const ACHIEVEMENTS = [
     pills: ['1.34 GWA', 'SASS President', 'BSIT · DNSC']
   },
   {
-    id: 'shs-ste', rank: 'HONORS', art: 'panabo-city.jpg', year: '2023–25',
+    id: 'shs-ste', rank: 'HONORS', art: 'img/schools/pcnhs-building.jpg', artAlt: 'Panabo City National High School main building',
+    gallery: [{ src: 'img/schools/pcnhs-field.jpg', cap: 'School field program · PCNHS' }], year: '2023–25',
     title: 'Graduated With Highest Honors (STEM) & High Honors (STE)',
     short: 'Highest Honors (STEM) & High Honors (STE)', org: 'Panabo City National High School',
     subtitle: 'Panabo City NHS · Robotics Teams (RoboSpark & ReggyRock)',
@@ -331,7 +333,8 @@ function honorBody(a) {
   return `
     <div class="pm-grid">
       <div class="pm-media">
-        <figure class="pm-shot${a.px ? ' is-px' : ''}"><img src="${srcOf(a.art)}" alt="${esc(a.title)}" /><figcaption>${esc(a.org)} · ${esc(a.year)}</figcaption></figure>
+        <figure class="pm-shot${a.px ? ' is-px' : ''}"><img src="${srcOf(a.art)}" alt="${esc(a.artAlt || a.title)}" /><figcaption>${esc(a.org)} · ${esc(a.year)}</figcaption></figure>
+        ${a.gallery?.length ? `<div class="pm-shots-row">${a.gallery.map((g) => shotHtml(g, g.cap)).join('')}</div>` : ''}
         ${a.logos?.length ? `<div class="pm-logos" aria-label="Official event marks">${a.logos.map((l) => `<figure class="pm-logo${l.dark ? ' is-dark' : ''}"><img src="${srcOf(l.src)}" alt="${esc(l.alt)}" loading="lazy" /><figcaption>${esc(l.cap)}</figcaption></figure>`).join('')}</div>` : ''}
       </div>
       <div class="pm-body">
