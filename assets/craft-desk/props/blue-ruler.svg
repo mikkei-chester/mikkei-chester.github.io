@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="120" viewBox="0 0 440 120">
+  <defs>
+    <linearGradient id="rulerBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8cc4ff"/>
+      <stop offset="45%" stop-color="#5aa1f5"/>
+      <stop offset="100%" stop-color="#3a7fd8"/>
+    </linearGradient>
+    <linearGradient id="rulerGloss" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.45)"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.12)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.35)"/>
+    </linearGradient>
+    <filter id="rShadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#0e264a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect x="16" y="18" width="408" height="80" rx="14" fill="url(#rulerBlue)" filter="url(#rShadow)"/>
+  <rect x="19" y="21" width="402" height="74" rx="12" fill="none" stroke="rgba(255,255,255,0.48)" stroke-width="2"/>
+  <rect x="24" y="24" width="392" height="18" rx="6" fill="url(#rulerGloss)"/>
+  <!-- Metric tick marks -->
+  <g stroke="#ffffff" stroke-linecap="round" opacity="0.92">
+    <line x1="44" y1="98" x2="44" y2="68" stroke-width="3"/>
+    <line x1="62" y1="98" x2="62" y2="82" stroke-width="2"/>
+    <line x1="80" y1="98" x2="80" y2="76" stroke-width="2.2"/>
+    <line x1="98" y1="98" x2="98" y2="82" stroke-width="2"/>
+    <line x1="116" y1="98" x2="116" y2="68" stroke-width="3"/>
+    <line x1="134" y1="98" x2="134" y2="82" stroke-width="2"/>
+    <line x1="152" y1="98" x2="152" y2="76" stroke-width="2.2"/>
+    <line x1="170" y1="98" x2="170" y2="82" stroke-width="2"/>
+    <line x1="188" y1="98" x2="188" y2="68" stroke-width="3"/>
+    <line x1="206" y1="98" x2="206" y2="82" stroke-width="2"/>
+    <line x1="224" y1="98" x2="224" y2="76" stroke-width="2.2"/>
+    <line x1="242" y1="98" x2="242" y2="82" stroke-width="2"/>
+    <line x1="260" y1="98" x2="260" y2="68" stroke-width="3"/>
+    <line x1="278" y1="98" x2="278" y2="82" stroke-width="2"/>
+    <line x1="296" y1="98" x2="296" y2="76" stroke-width="2.2"/>
+    <line x1="314" y1="98" x2="314" y2="82" stroke-width="2"/>
+    <line x1="332" y1="98" x2="332" y2="68" stroke-width="3"/>
+    <line x1="350" y1="98" x2="350" y2="82" stroke-width="2"/>
+    <line x1="368" y1="98" x2="368" y2="76" stroke-width="2.2"/>
+    <line x1="386" y1="98" x2="386" y2="82" stroke-width="2"/>
+    <line x1="404" y1="98" x2="404" y2="68" stroke-width="3"/>
+  </g>
+</svg>

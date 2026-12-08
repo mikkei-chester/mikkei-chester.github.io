@@ -3,582 +3,314 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mike - Portfolio</title>
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="imgs/picshur-removebg-preview.png" />
-
-  <!-- External CSS -->
-  <link rel="stylesheet" href="style.css" />
-  
-  <!-- AOS animations -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
-  <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-  <!-- Google Fonts -->
+  <title>MIKKEI — Mike Chester Dumail · Portfolio 2026</title>
+  <meta name="description" content="Mike Chester M. Dumail (Mikkei) — web developer, UI restyler, and regional robotics champion from Panabo City, Philippines. Builder of BloodLink, Sarry, CivicPatrol UI, and Flow UI." />
+  <meta name="theme-color" content="#1B7F53" />
+  <link rel="icon" type="image/png" href="imgs/picshur-clean.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=DotGothic16&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-
-<!-- Temporary inline styles to fix white background -->
-<style>
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: var(--ff-body);
-    font-size: 1rem;
-    line-height: 1.7;
-    overflow-x: hidden;
-  }
-
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
-    opacity: 0.025;
-    pointer-events: none;
-    z-index: 0;
-  }
-</style>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Navigation Bar -->
-<nav id="mainNav">
-  <div class="container-fluid px-4 px-lg-5 d-flex align-items-center justify-content-between">
-    <a class="nav-brand text-decoration-none" href="#">Mikkei<span>.</span></a>
+  <!-- ===== Floating sticker nav ===== -->
+  <nav class="dock" aria-label="Primary">
+    <a class="dock-brand" href="#top" aria-label="MIKKEI, back to top">MIKKEI</a>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#archive">Archive</a>
+    <button type="button" class="dock-cli" data-open-cli="petsim" aria-label="Open interactive CLI terminal">&gt;_ CLI</button>
+  </nav>
 
-    <!-- Desktop menu -->
-    <ul class="navbar-nav d-none d-lg-flex flex-row gap-1 mb-0">
-      <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-      <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-      <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-      <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-      <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-    </ul>
+  <main id="main">
+    <!-- =====================================================================
+         BAND 1 — HERO CUTTING MAT + TORN SPIRAL SHEET
+         ===================================================================== -->
+    <section class="band band-hero" id="top" aria-labelledby="heroTitle">
+      <div class="mat mat-hero">
+        <img class="prop prop-keyboard" src="assets/craft-desk/props/keyboard-top.png" alt="" aria-hidden="true" />
+        <img class="prop prop-triangle" src="assets/craft-desk/props/yellow-triangle-ruler.png" alt="" aria-hidden="true" />
+        <img class="prop prop-ruler" src="assets/craft-desk/props/blue-ruler.svg" alt="" aria-hidden="true" />
+        <img class="prop prop-compass" src="assets/craft-desk/props/drafting-compass.svg" alt="" aria-hidden="true" />
 
-    <!-- Mobile menu button -->
-    <button class="btn p-0 d-lg-none" style="background:none; border:none;" data-bs-toggle="offcanvas" data-bs-target="#navOffcanvas">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round">
-        <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
-      </svg>
-    </button>
-  </div>
-</nav>
+        <div class="sheet sheet-hero">
+          <div class="paper paper-spiral" aria-hidden="true"></div>
+          <img class="prop prop-clip" src="assets/craft-desk/props/pink-binder-clip.png" alt="" aria-hidden="true" />
+          <img class="prop prop-folder" src="assets/craft-desk/props/yellow-folder.png" alt="" aria-hidden="true" />
+          <img class="prop prop-clipboard" src="assets/craft-desk/props/mini-clipboard.svg" alt="" aria-hidden="true" />
+          <img class="prop prop-pencil" src="assets/craft-desk/props/yellow-pencil.png" alt="" aria-hidden="true" />
+          <img class="prop prop-scissors" src="assets/craft-desk/props/blue-scissors.png" alt="" aria-hidden="true" />
 
-<!-- Mobile offcanvas -->
-<div class="offcanvas offcanvas-end" tabindex="-1" id="navOffcanvas">
-  <div class="offcanvas-header border-bottom" style="border-color: var(--border) !important;">
-    <span class="nav-brand">Mike<span style="color:var(--accent)">.</span></span>
-    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
-  </div>
-  <div class="offcanvas-body d-flex flex-column gap-1 pt-3">
-    <a class="nav-link" href="#about" id="offcanvasAbout">About</a>
-    <a class="nav-link" href="#education" id="offcanvasEdu">Education</a>
-    <a class="nav-link" href="#experience" id="offcanvasExp">Experience</a>
-    <a class="nav-link" href="#projects" id="offcanvasProj">Projects</a>
-    <a class="nav-link" href="#contact" id="offcanvasContact">Contact</a>
-  </div>
-</div>
+          <div class="hero-stage">
+            <div class="selection" aria-hidden="false">
+              <span class="h h-tl" aria-hidden="true"></span><span class="h h-tc" aria-hidden="true"></span><span class="h h-tr" aria-hidden="true"></span>
+              <span class="h h-ml" aria-hidden="true"></span><span class="h h-mr" aria-hidden="true"></span>
+              <span class="h h-bl" aria-hidden="true"></span><span class="h h-bc" aria-hidden="true"></span><span class="h h-br" aria-hidden="true"></span>
 
-<!-- Hero Section -->
-<section id="hero">
-  <div class="container px-4 px-lg-5">
-    <div class="row align-items-center g-4">
-      <div class="col-12 col-md-7" data-aos="fade-right" data-aos-duration="800">
-        <p class="hero-eyebrow">IT Student &amp; Developer</p>
-        <h1 class="hero-title">Hi, I'm <em>Mike</em> —<br>I build things for the web and the <em>digital</em> world.</h1>
-        <p class="hero-sub">A passionate IT student with a knack for creating clean, functional, and meaningful software experiences.</p>
-        <div class="d-flex flex-wrap gap-3">
-          <a href="#projects" class="hero-cta">View Projects
-            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="#contact" class="hero-cta-ghost">Get in Touch</a>
+              <h1 class="px-title hero-title" id="heroTitle">
+                <span class="sr-only">Mike Chester Dumail — </span>
+                <span class="hero-line">PORT</span>
+                <span class="hero-line hero-line-2">FOLIO</span>
+              </h1>
+              <span class="hero-side px-title" aria-hidden="true">MIK<br />KEI.</span>
+              <span class="sticker-2026" aria-hidden="true">2026</span>
+              <img class="deco deco-arrow" src="assets/craft-desk/vectors/arrow-doodle.svg" alt="" aria-hidden="true" />
+              <img class="deco deco-spark-pink" src="assets/craft-desk/vectors/sparkle-pink.svg" alt="" aria-hidden="true" />
+              <img class="deco deco-spark-blue" src="assets/craft-desk/vectors/sparkle-blue.svg" alt="" aria-hidden="true" />
+              <img class="deco deco-spark-pink-2" src="assets/craft-desk/vectors/sparkle-pink.svg" alt="" aria-hidden="true" />
+              <img class="deco deco-cursor" src="assets/craft-desk/props/yellow-cursor.png" alt="" aria-hidden="true" />
+            </div>
+            <p class="hero-lede">Web developer, UI restyler &amp; regional robotics champion from Panabo City, PH — building BloodLink, Sarry, CivicPatrol &amp; Flow.</p>
+          </div>
+
+          <ul class="caps" aria-label="Capabilities">
+            <li>Web &amp; Full-Stack</li>
+            <li>UI Restyling</li>
+            <li>Mobile Apps</li>
+            <li>Arduino Robotics</li>
+          </ul>
+        </div>
+
+        <!-- metadata pill bar -->
+        <div class="meta-bar" aria-label="Contact details">
+          <span class="meta-role">Web Developer / UI Restyler</span>
+          <span class="meta-pill"><small>Name</small><span>Mike Chester Dumail</span></span>
+          <a class="meta-pill" href="https://github.com/mikkei-chester" target="_blank" rel="noopener noreferrer"><small>GitHub</small><span>mikkei-chester</span></a>
+          <a class="meta-pill" href="tel:+639059051606"><small>Phone</small><span>+63 905 905 1606</span></a>
+          <button type="button" class="meta-pill" data-copy="mikeechester06@gmail.com"><small>Email · copy</small><span class="copy-label">mikeechester06@gmail.com</span></button>
+          <a class="meta-pill" href="Mike_Chester_Dumail_Resume.pdf" download><small>Resume</small><span>Download PDF ↓</span></a>
         </div>
       </div>
-      <div class="col-12 col-md-5 d-flex justify-content-center" data-aos="fade-left" data-aos-duration="800" data-aos-delay="100">
-        <div class="position-relative">
-          <div class="avatar-wrap">
-            <img class="avatar-img" src="imgs/picshur.png" alt="Mike">
+    </section>
+
+    <!-- =====================================================================
+         BAND 2 — ABOUT ME WOODEN CLIPBOARD
+         ===================================================================== -->
+    <section class="band band-about" id="about" aria-labelledby="aboutTitle">
+      <div class="board">
+        <img class="prop prop-board-folder" src="assets/craft-desk/props/yellow-folder.png" alt="" aria-hidden="true" />
+        <div class="base-card">
+          <div class="about-grid">
+            <!-- left: lanyard ID + name tag -->
+            <div class="id-col">
+              <figure class="lanyard">
+                <img class="lanyard-photo" src="imgs/picshur-clean.png" alt="Portrait of Mike Chester Dumail" width="500" height="500" />
+                <img class="lanyard-frame" src="assets/craft-desk/props/lanyard-id-frame.svg" alt="" aria-hidden="true" />
+                <img class="deco lanyard-spark" src="assets/craft-desk/vectors/sparkle-blue.svg" alt="" aria-hidden="true" />
+              </figure>
+              <div class="name-tag">
+                <p class="name-tag-name"><mark>Mike Chester M. Dumail</mark></p>
+                <dl>
+                  <div><dt>Course</dt><dd>BSIT 2nd Year</dd></div>
+                  <div><dt>School</dt><dd>DNSC · 1.34 GWA</dd></div>
+                  <div><dt>Based</dt><dd>Panabo City, PH</dd></div>
+                  <div><dt>Email</dt><dd><button type="button" class="link-copy" data-copy="mikeechester06@gmail.com"><span class="copy-label">mikeechester06@gmail.com</span></button></dd></div>
+                </dl>
+              </div>
+              <img class="prop prop-id-pencil" src="assets/craft-desk/props/yellow-pencil.png" alt="" aria-hidden="true" />
+              <img class="deco prop-id-spark" src="assets/craft-desk/vectors/sparkle-pink.svg" alt="" aria-hidden="true" />
+              <img class="deco prop-id-arrow" src="assets/craft-desk/vectors/arrow-doodle.svg" alt="" aria-hidden="true" />
+            </div>
+
+            <!-- right: graph notebook sheet -->
+            <div class="graph-sheet">
+              <div class="paper paper-graph" aria-hidden="true"></div>
+              <div class="graph-inner">
+                <h2 class="px-title about-title" id="aboutTitle">ABOUT ME</h2>
+                <div class="about-cols">
+                  <div class="about-col">
+                    <h3 class="col-head">Education &amp; Experience</h3>
+                    <ol class="timeline">
+                      <li>
+                        <span class="tl-date">2025 — Present</span>
+                        <span class="tl-tag">BSIT 2nd Year</span>
+                        <p><strong>Davao del Norte State College.</strong> President's Lister (1.34 GWA) and <strong>SASS President</strong>. Co-developing BloodLink, shipping Sarry, and authoring the 2026 PetSim RPG paper.</p>
+                      </li>
+                      <li>
+                        <span class="tl-date">2023 — 2025</span>
+                        <span class="tl-tag">STEM · Highest Honors</span>
+                        <p><strong>Panabo City NHS.</strong> Robolution 2024 <strong>Overall Champion</strong>, Robotics Championship International (Oradea, Romania) qualifier with RoboSpark, and 3rd at CodeClash.</p>
+                      </li>
+                      <li>
+                        <span class="tl-date">2019 — 2023</span>
+                        <span class="tl-tag">STE · High Honors</span>
+                        <p><strong>Panabo City NHS.</strong> Main programmer for the STE final Arduino project, an obstacle-avoiding robot car.</p>
+                      </li>
+                    </ol>
+                  </div>
+                  <div class="about-col">
+                    <h3 class="col-head">Personal Bio</h3>
+                    <p class="bio">I design, build, and restyle websites, full-stack web apps, and mobile tools, from <strong>BloodLink</strong> and <strong>Sarry</strong> to restyled interfaces for <strong>CivicPatrol</strong> and <strong>Flow</strong>, alongside championship Arduino robots. I care about clear hierarchy, honest data, and interfaces people actually use every day.</p>
+                    <h3 class="col-head">Core Skills</h3>
+                    <ul class="skill-tiles" aria-label="Core tech skills">
+                      <li class="t-html" title="HTML5"><b>H5</b><span>HTML5</span></li>
+                      <li class="t-css" title="CSS3"><b>C3</b><span>CSS3</span></li>
+                      <li class="t-js" title="JavaScript"><b>JS</b><span>JavaScript</span></li>
+                      <li class="t-ts" title="TypeScript"><b>TS</b><span>TypeScript</span></li>
+                      <li class="t-bs" title="Bootstrap"><b>B</b><span>Bootstrap</span></li>
+                      <li class="t-php" title="PHP"><b>php</b><span>PHP</span></li>
+                      <li class="t-lv" title="Laravel"><b>Lv</b><span>Laravel</span></li>
+                      <li class="t-sql" title="MySQL"><b>SQL</b><span>MySQL</span></li>
+                      <li class="t-rn" title="React Native / Expo"><b>RN</b><span>Expo</span></li>
+                      <li class="t-jv" title="Java"><b>Jv</b><span>Java</span></li>
+                      <li class="t-py" title="Python"><b>Py</b><span>Python</span></li>
+                      <li class="t-rs" title="Rust"><b>Rs</b><span>Rust</span></li>
+                      <li class="t-ar" title="Arduino"><b>∞</b><span>Arduino</span></li>
+                      <li class="t-git" title="Git"><b>Git</b><span>Git</span></li>
+                      <li class="t-fg" title="Figma"><b>Fg</b><span>Figma</span></li>
+                      <li class="t-cv" title="Canva"><b>Cv</b><span>Canva</span></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="avatar-ring"></div>
+
+          <div class="about-foot">
+            <ul class="spec-pills" aria-label="Core specialties">
+              <li>Laravel Systems</li>
+              <li>UI Restyling</li>
+              <li>React Native Apps</li>
+              <li>Arduino C++</li>
+            </ul>
+            <button type="button" class="cli-stamp" data-open-cli="petsim" aria-label="Open the PetSim RPG and Money Tracker CLI terminal">
+              <span class="stamp-face" aria-hidden="true">
+                <svg viewBox="0 0 21 21" width="64" height="64" shape-rendering="crispEdges">
+                  <rect width="21" height="21" fill="#fff"/>
+                  <path fill="#182436" d="M1 1h7v7H1zM13 1h7v7h-7zM1 13h7v7H1z"/>
+                  <path fill="#fff" d="M2 2h5v5H2zM14 2h5v5h-5zM2 14h5v5H2z"/>
+                  <path fill="#182436" d="M3 3h3v3H3zM15 3h3v3h-3zM3 15h3v3H3z"/>
+                  <path fill="#1B7F53" d="M10 9h1v1h-1zM11 10h1v1h-1zM10 11h1v1h-1zM13 12h4v1h-4z"/>
+                  <path fill="#182436" d="M9 1h2v2H9zM10 4h2v1h-2zM9 6h1v2H9zM1 9h2v1H1zM4 10h2v1H4zM14 9h2v2h-2zM18 10h2v1h-2zM9 14h2v1H9zM12 15h2v2h-2zM16 14h3v1h-3zM10 17h1v3h-1zM15 18h2v2h-2zM18 17h2v1h-2z"/>
+                </svg>
+              </span>
+              <span class="stamp-note">tap to run<br />my CLI! &gt;_</span>
+            </button>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<hr class="divider" />
+    <!-- =====================================================================
+         BAND 3 — CONTENTS / FEATURED PROJECTS + ARCHIVE
+         ===================================================================== -->
+    <section class="band band-work" id="work" aria-labelledby="workTitle">
+      <div class="mat mat-work">
+        <img class="prop prop-keyboard prop-keyboard-2" src="assets/craft-desk/props/keyboard-top.png" alt="" aria-hidden="true" />
+        <img class="prop prop-ruler-2" src="assets/craft-desk/props/blue-ruler.svg" alt="" aria-hidden="true" />
+        <img class="prop prop-triangle-2" src="assets/craft-desk/props/yellow-triangle-ruler.png" alt="" aria-hidden="true" />
+        <img class="prop prop-compass-2" src="assets/craft-desk/props/drafting-compass.svg" alt="" aria-hidden="true" />
 
-<!-- About + Tech Stack -->
-<section id="about">
-  <div class="container px-4 px-lg-5">
-    <div class="row g-5">
+        <h2 class="px-title contents-title" id="workTitle">CONTENTS <span aria-hidden="true">&gt;&gt;&gt;&gt;</span></h2>
 
-      <!-- About text -->
-      <div class="col-lg-5" data-aos="fade-right">
-        <p class="section-label">About Me</p>
-        <h2 class="section-title">A quick<br><em style="font-style:italic;">introduction.</em></h2>
-        <p class="mb-4">I'm a dedicated IT student with a strong foundation in programming, problem-solving, and full-stack development. My journey in technology has been driven by a deep passion for creating impactful and elegant solutions.</p>
-        <p>When I'm not coding, I enjoy exploring new technologies and other niche things anywhere, and I find my way pushing myself to learn something new every day.</p>
-
-        <div class="row g-3 mt-2">
-          <div class="col-4" data-aos="zoom-in" data-aos-delay="100">
-            <div class="about-stat"><div class="num">3+</div><div class="lbl">Projects</div></div>
-          </div>
-          <div class="col-4" data-aos="zoom-in" data-aos-delay="200">
-            <div class="about-stat"><div class="num">5+</div><div class="lbl">Technologies</div></div>
-          </div>
-          <div class="col-4" data-aos="zoom-in" data-aos-delay="300">
-            <div class="about-stat"><div class="num">2+</div><div class="lbl">Yrs. Learning</div></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tech stack icons -->
-      <div class="col-lg-7" data-aos="fade-left">
-        <p class="section-label">Tech Stack</p>
-        <h2 class="section-title" style="margin-bottom:1.5rem;">Tools I work with.</h2>
-        <ul class="list-unstyled tech-grid">
-          <li data-aos="zoom-in" data-aos-delay="50">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
-            <span>Java</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 60%"></div></div>
+        <ol class="cards" aria-label="Featured projects">
+          <li class="card-slot">
+            <button type="button" class="card" data-pid="bloodlink" aria-label="Open case study: BloodLink">
+              <span class="card-paper" aria-hidden="true"></span>
+              <img class="card-clip" src="assets/craft-desk/props/pink-binder-clip.png" alt="" aria-hidden="true" />
+              <span class="card-shot"><img src="imgs/bloodlink-home.jpg" alt="" loading="lazy" /></span>
+              <span class="card-num">01</span>
+              <span class="card-title">BloodLink</span>
+              <span class="card-sub">Laravel blood donation &amp; inventory system</span>
+              <img class="card-cursor" src="assets/craft-desk/props/yellow-cursor.png" alt="" aria-hidden="true" />
+            </button>
           </li>
-          <li data-aos="zoom-in" data-aos-delay="100">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" />
-            <span>HTML5</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 80%"></div></div>
+          <li class="card-slot">
+            <button type="button" class="card" data-pid="sarry" aria-label="Open case study: Sarry (live site available)">
+              <span class="card-paper" aria-hidden="true"></span>
+              <img class="card-clip" src="assets/craft-desk/props/pink-binder-clip.png" alt="" aria-hidden="true" />
+              <span class="card-live" aria-hidden="true"><i></i>LIVE</span>
+              <span class="card-shot"><img src="imgs/sarry-web.png" alt="" loading="lazy" /></span>
+              <span class="card-num">02</span>
+              <span class="card-title">Sarry</span>
+              <span class="card-sub">Sari-sari store app with TFLite scanning</span>
+            </button>
           </li>
-          <li data-aos="zoom-in" data-aos-delay="150">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
-            <span>CSS3</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 60%"></div></div>
+          <li class="card-slot">
+            <button type="button" class="card" data-pid="civicpatrol" aria-label="Open case study: CivicPatrol">
+              <span class="card-paper" aria-hidden="true"></span>
+              <img class="card-clip" src="assets/craft-desk/props/pink-binder-clip.png" alt="" aria-hidden="true" />
+              <span class="card-shot"><img src="imgs/civicpatrol.png" alt="" loading="lazy" /></span>
+              <span class="card-num">03</span>
+              <span class="card-title">CivicPatrol</span>
+              <span class="card-sub">Panabo hazard tracker · UI restyle</span>
+            </button>
           </li>
-          <li data-aos="zoom-in" data-aos-delay="200">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" />
-            <span>Bootstrap</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 45%"></div></div>
+          <li class="card-slot">
+            <button type="button" class="card" data-pid="flow" aria-label="Open case study: Flow">
+              <span class="card-paper" aria-hidden="true"></span>
+              <img class="card-clip" src="assets/craft-desk/props/pink-binder-clip.png" alt="" aria-hidden="true" />
+              <span class="card-shot"><img src="imgs/flow.png" alt="" loading="lazy" /></span>
+              <span class="card-num">04</span>
+              <span class="card-title">Flow</span>
+              <span class="card-sub">Peso-first budget tracker · UI restyle</span>
+            </button>
           </li>
-          <li data-aos="zoom-in" data-aos-delay="250">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
-            <span>Python</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 20%"></div></div>
-          </li>
-          <li data-aos="zoom-in" data-aos-delay="300">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
-            <span>MySQL</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 20%"></div></div>
-          </li>
-          <li data-aos="zoom-in" data-aos-delay="350">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
-            <span>JavaScript</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 10%"></div></div>
-          </li>
-          <li data-aos="zoom-in" data-aos-delay="400">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" />
-            <span>Git</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 30%"></div></div>
-          </li>
-          <li data-aos="zoom-in" data-aos-delay="450">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" />
-            <span>Arduino</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 80%"></div></div>
-          </li>
-          <li data-aos="zoom-in" data-aos-delay="500">
-            <img class="tech-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" />
-            <span>Figma</span>
-            <div class="tech-bar-wrap"><div class="tech-bar" style="--pct: 15%"></div></div>
-          </li>
-        </ul>
-      </div>
+        </ol>
 
+        <!-- archive drawer -->
+        <details class="archive" id="archive" open>
+          <summary class="archive-summary">
+            <span class="archive-tab">ARCHIVE</span>
+            <span class="archive-count" id="archiveCount">5 more builds · 5 honors</span>
+            <span class="archive-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="archive-sheet">
+            <div class="paper paper-archive" aria-hidden="true"></div>
+            <div class="archive-inner">
+              <div class="archive-filters" role="group" aria-label="Filter archive">
+                <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="chip" data-filter="systems" aria-pressed="false">Systems</button>
+                <button type="button" class="chip" data-filter="web" aria-pressed="false">Web</button>
+                <button type="button" class="chip" data-filter="robotics" aria-pressed="false">Robotics</button>
+                <button type="button" class="chip" data-filter="honors" aria-pressed="false">Honors</button>
+              </div>
+              <ul class="archive-list" id="archiveList"></ul>
+            </div>
+          </div>
+        </details>
+
+        <!-- footer metadata bar -->
+        <footer class="meta-bar meta-bar-foot" aria-label="Footer contact details">
+          <span class="meta-role">Let's build your next site</span>
+          <a class="meta-pill" href="mailto:mikeechester06@gmail.com?subject=Website%20%2F%20UI%20Project%20Inquiry"><small>Start a project</small><span>Send an email ↗</span></a>
+          <button type="button" class="meta-pill" data-copy="mikeechester06@gmail.com"><small>Email · copy</small><span class="copy-label">mikeechester06@gmail.com</span></button>
+          <a class="meta-pill" href="https://github.com/mikkei-chester" target="_blank" rel="noopener noreferrer"><small>GitHub</small><span>mikkei-chester</span></a>
+          <span class="meta-pill"><small>Local time</small><span id="footClock">Panabo City, PH</span></span>
+          <a class="meta-pill" href="Mike_Chester_Dumail_Resume.pdf" download><small>Resume</small><span>Download PDF ↓</span></a>
+        </footer>
+        <p class="colophon">© 2026 MIKKEI · Mike Chester M. Dumail · Hand-cut on a wood desk in Panabo City, PH</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Project / achievement case-study modal ===== -->
+  <dialog class="modal paper-modal" id="projectModal" aria-labelledby="pmTitle">
+    <button type="button" class="modal-close" id="pmClose" aria-label="Close details">×</button>
+    <div class="pm-content" id="pmContent"></div>
+  </dialog>
+
+  <!-- ===== Dual-program CLI terminal ===== -->
+  <dialog class="modal term" id="cliModal" aria-label="Interactive CLI terminal">
+    <div class="term-bar">
+      <div class="term-tabs" role="group" aria-label="Switch terminal program">
+        <button type="button" class="term-tab is-on" data-prog="petsim" aria-pressed="true">petsim.jar</button>
+        <button type="button" class="term-tab" data-prog="money" aria-pressed="false">money-tracker (rust)</button>
+      </div>
+      <button type="button" class="term-close" id="cliClose" aria-label="Close terminal">×</button>
     </div>
-  </div>
-</section>
+    <pre class="term-out" id="cliOut" aria-live="polite"></pre>
+    <form class="term-in" id="cliForm">
+      <span aria-hidden="true">&gt;</span>
+      <input id="cliInput" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command input" placeholder="type help..." />
+    </form>
+    <div class="term-quick" id="cliQuick"></div>
+  </dialog>
 
-<hr class="divider" />
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<!-- Education -->
-<section id="education">
-  <div class="container px-4 px-lg-5">
-    <div class="row">
-      <div class="col-12 mb-4" data-aos="fade-up">
-        <p class="section-label">Education</p>
-        <h2 class="section-title">Where I studied.</h2>
-        <p class="section-sub">My academic background and the institutions that shaped my technical foundation.</p>
-      </div>
-    </div>
-
-    <div class="row row-cols-1 row-cols-lg-2 g-4">
-      <!-- University -->
-      <div class="col">
-        <div class="edu-card h-100" data-aos="fade-up" data-aos-delay="50">
-          <div>
-            <h4 class="edu-degree">Bachelor of Science in Information Technology</h4>
-            <div class="edu-school">Davao del Norte State College — [Panabo City, Philippines]</div>
-            <div class="edu-period">2025 – Present</div>
-            <p class="edu-desc">Focused on website development, database management, and systems analysis. Actively participating in various tech-related activities and projects. <span class="badge-custom">Current</span></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Senior High -->
-      <div class="col">
-        <div class="edu-card h-100" data-aos="fade-up" data-aos-delay="100">
-          <div>
-            <h4 class="edu-degree">Senior High School — STEM Strand</h4>
-            <div class="edu-school">Panabo City National High School — [Panabo City, Philippines]</div>
-            <div class="edu-period">2023 – 2025</div>
-            <p class="edu-desc">Completed the Science, Technology, Engineering and Mathematics (STEM) strand with an outstanding academic performance in varying subject categories. <span class="badge-custom">With Highest Honors</span></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Junior High -->
-      <div class="col">
-        <div class="edu-card h-100" data-aos="fade-up" data-aos-delay="100">
-          <div>
-            <h4 class="edu-degree">Junior High School — Science, Technology, and Engineering (STE)</h4>
-            <div class="edu-school">Panabo City National High School — [Panabo City, Philippines]</div>
-            <div class="edu-period">2019 – 2023</div>
-            <p class="edu-desc">Completed the Science, Technology, and Engineering (STE) strand with a slight focus on Arduino fundamentals, and also passed with excellent grades. <span class="badge-custom">With High Honors</span></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Elementary -->
-      <div class="col">
-        <div class="edu-card h-100" data-aos="fade-up" data-aos-delay="50">
-          <div>
-            <h4 class="edu-degree">Elementary Grade</h4>
-            <div class="edu-school">Salvacion Elementary School — [Panabo City, Philippines]</div>
-            <div class="edu-period">2013 – 2019</div>
-            <p class="edu-desc">Graduated from Salvacion Elementary School. Especially excelled in academics involving science and a bit of mathematics. <span class="badge-custom">With Honors, 3rd-Rank</span></p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- Experience & Achievements -->
-<section id="experience">
-  <div class="container px-4 px-lg-5">
-    <div class="row g-5">
-
-      <!-- Experience timeline -->
-      <div class="col-lg-6" data-aos="fade-right">
-        <p class="section-label">Experience</p>
-        <h2 class="section-title" style="margin-bottom:2.5rem;">What I've done.</h2>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-period">Oct 2024 – Dec 2024</div>
-            <h4 class="timeline-title">ReggyRock Team</h4>
-            <div class="timeline-org">Co-Developer and Programmer</div>
-            <p class="timeline-body">Contributed to the development of the ReggyRock team's projects, focusing on programming and implementation. Eventually became a key contributor to the team's success.</p>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-period">Sep 2023 – Dec 2023</div>
-            <h4 class="timeline-title">RoboSpark Team</h4>
-            <div class="timeline-org">Co-Developer and Programmer</div>
-            <p class="timeline-body">Assisted with the development of various Line-Following Arduino Robots. Implemented sensor integration ensuring flawless and pinpoint traversing accuracy. Secured qualification for the international robotics competition.</p>
-          </div>
-          <div class="timeline-item" style="padding-bottom:0">
-            <div class="timeline-dot"></div>
-            <div class="timeline-period">2022 – 2023</div>
-            <h4 class="timeline-title">STE Final Arduino Project</h4>
-            <div class="timeline-org">Main Programmer</div>
-            <p class="timeline-body">Contributed to programming and developing the final Arduino project. Finalized the creation of Line-Following and Obstacle-Avoidance Robot Car.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Achievements timeline -->
-      <div class="col-lg-6" data-aos="fade-left">
-        <p class="section-label">Achievements</p>
-        <h2 class="section-title" style="margin-bottom:2.5rem;">Recognition & awards.</h2>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-dot" style="background: var(--accent2); box-shadow: 0 0 0 3px rgba(92,234,192,0.2);"></div>
-            <div class="timeline-period" style="color: var(--accent2)">2024</div>
-            <h4 class="timeline-title">Overall Champion — Regional Erovoutika Robolution</h4>
-            <div class="timeline-org">Erovoutika Robolution</div>
-            <p class="timeline-body">Won the overall championship in a rigorous showcase of various creation of Arduino projects given a time of 8 hours for completion.</p>
-            <span class="badge-custom">Overall Champion</span>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-dot" style="background: var(--accent2); box-shadow: 0 0 0 3px rgba(92,234,192,0.2);"></div>
-            <div class="timeline-period" style="color: var(--accent2)">2024</div>
-            <h4 class="timeline-title">CodeClash — Programming Contest</h4>
-            <div class="timeline-org">Mapua MCM Cup</div>
-            <p class="timeline-body">Secured 3rd place in the group programming contest, demonstrating strong problem-solving, teamwork collaboration, and coding skills under pressure.</p>
-            <span class="badge-custom">3rd Place</span>
-          </div>
-          <div class="timeline-item" style="padding-bottom:0">
-            <div class="timeline-dot" style="background: var(--accent2); box-shadow: 0 0 0 3px rgba(92,234,192,0.2);"></div>
-            <div class="timeline-period" style="color: var(--accent2)">2024</div>
-            <h4 class="timeline-title">International Robotics Competition Qualifier — Romania</h4>
-            <div class="timeline-org">International Robotics Competition</div>
-            <p class="timeline-body">Qualified for the international robotics competition as a representative for the Philippines. Did not participate due to fund shortage.</p>
-            <span class="badge-custom">Qualified — Did not attend</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- Projects -->
-<section id="projects">
-  <div class="container px-4 px-lg-5">
-    <div class="row">
-      <div class="col-12 mb-2" data-aos="fade-up">
-        <p class="section-label">Projects</p>
-        <h2 class="section-title">Things I've built.</h2>
-        <p class="section-sub">A selection of personal and academic projects. Click to view code or see details.</p>
-      </div>
-    </div>
-
-    <!-- Java projects -->
-
-    <!-- PetSim RPG -->
-    <div class="proj-category" data-aos="fade-up">Java</div>
-    <div class="row g-4 mb-5">
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-        <div class="project-card">
-          <div class="project-thumb">
-            <img src="imgs/petsim.png" alt="PetSim RPG">
-            <span class="proj-lang">Java</span>
-          </div>
-          <div class="project-body">
-            <h5 class="project-title">PetSim RPG</h5>
-            <p class="project-desc">A java file application running in command line interface simulating a pet-raising RPG using fundamental Java concepts.</p>
-            <div class="project-tags"><span class="tag">Java</span><span class="tag">CLI Interaction</span></div>
-            <div class="project-links">
-              <a href="https://github.com/mikkei-chester/1stYear-Projects_COMP/blob/main/FIRST_SEM_PROJECTS/PETSIMRPG/PetSimRPG_FINAL.java" target="_blank" class="btn-proj btn-proj-fill">View Project</a>
-              <a href="https://github.com/mikkei-chester/1stYear-Projects_COMP/tree/main/FIRST_SEM_PROJECTS" target="_blank" class="btn-proj btn-proj-outline">GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- QBank -->
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="project-card">
-          <div class="project-thumb">
-            <img src="imgs/qbank.png" alt="Project Two">
-            <span class="proj-lang">Java</span>
-          </div>
-          <div class="project-body">
-            <h5 class="project-title">QBank</h5>
-            <p class="project-desc">A simple banking application built with Java and MySQL, featuring user authentication and basic transaction management.</p>
-            <div class="project-tags"><span class="tag">Java</span><span class="tag">JDBC</span><span class="tag">MySQL</span></div>
-            <div class="project-links">
-              <a href="https://github.com/mikkei-chester/1stYear-Projects_COMP/tree/main/SECOND_SEM_PROJECTS/Java_Banking_Project"  target="_blank" class="btn-proj btn-proj-fill">View Project</a>
-              <a href="https://github.com/mikkei-chester/1stYear-Projects_COMP/tree/main/SECOND_SEM_PROJECTS/Java_Banking_Project/src" target="_blank" class="btn-proj btn-proj-outline">GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Web projects -->
-
-    <!-- Witty Personal Resume -->
-    <div class="proj-category" data-aos="fade-up">Web Development</div>
-    <div class="row g-4 mb-5">
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-        <div class="project-card">
-          <div class="project-thumb">
-            <img src="imgs/resume.png" alt="Portfolio Website">
-            <span class="proj-lang">HTML/CSS</span>
-          </div>
-          <div class="project-body">
-            <h5 class="project-title">Witty Personal Resume</h5>
-            <p class="project-desc">A modern, responsive personal resume website built with HTML and CSS.</p>
-            <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
-            <div class="project-links">
-              <a href="https://github.com/mikkei-chester/PORTFOLIO_WEBSITE/blob/main/PersonalResumePic.png" target="_blank" class="btn-proj btn-proj-fill">View Project</a>
-              <a href="https://github.com/mikkei-chester/PORTFOLIO_WEBSITE/tree/main" target="_blank" class="btn-proj btn-proj-outline">GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- DayBreak Corner -->
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="project-card">
-          <div class="project-thumb">
-            <img src="imgs/daybrik.png" alt="DayBreak Corner">
-            <span class="proj-lang">HTML/CSS</span>
-          </div>
-          <div class="project-body">
-            <h5 class="project-title">DayBreak Corner</h5>
-            <p class="project-desc">A simple website for a local coffee milktea shop, featuring a responsive design and easy navigation.</p>
-            <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span></div>
-            <div class="project-links">
-              <a href="https://github.com/mikkei-chester/1stYear-Projects_COMP/tree/main/SECOND_SEM_PROJECTS/Website_Project" target="_blank" class="btn-proj btn-proj-fill">View Project</a>
-              <a href="https://github.com/mikkei-chester/1stYear-Projects_COMP/tree/main/SECOND_SEM_PROJECTS/Website_Project/templates_website" target="_blank" class="btn-proj btn-proj-outline">GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Website Portfolio -->
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="project-card">
-          <div class="project-thumb">
-            <img src="imgs/webportfolio.png" alt="Website Portfolio">
-            <span class="proj-lang">HTML/CSS</span>
-          </div>
-          <div class="project-body">
-            <h5 class="project-title">Website Portfolio</h5>
-            <p class="project-desc">A responsive website portfolio showcasing my projects, skills, and other niche things.</p>
-            <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span></div>
-            <div class="project-links">
-              <a href="https://github.com/mikkei-chester/mikkei-chester.github.io" target="_blank" class="btn-proj btn-proj-fill">View Project</a>
-              <a href="https://github.com/mikkei-chester/mikkei-chester.github.io" target="_blank" class="btn-proj btn-proj-outline">GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Arduino projects -->
-    <div class="proj-category" data-aos="fade-up">Arduino</div>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-        <div class="project-card">
-          <div class="project-thumb">
-            <img src="imgs/obstacle_avoidance_car.jpg" alt="Arduino Project">
-            <span class="proj-lang">Arduino</span>
-          </div>
-          <div class="project-body">
-            <h5 class="project-title">Obstacle Avoidance Robot Car</h5>
-            <p class="project-desc">A robot car that can detect and avoid obstacles using HC-SR04 ultrasonic sensor mounted on Servo Motor SG90.</p>
-            <div class="project-tags"><span class="tag">Arduino</span></div>
-            <div class="project-links">
-              <a href="https://github.com/mikkei-chester/ARDUINO-PROJECTS_COMP/blob/main/JHS_ARDUINO_PROJ/OBSTACLE_AVOIDANCE_CAR.ino" target="_blank" class="btn-proj btn-proj-fill">View Project</a>
-              <a href="https://github.com/mikkei-chester/ARDUINO-PROJECTS_COMP/tree/main/JHS_ARDUINO_PROJ" target="_blank" class="btn-proj btn-proj-outline">GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="project-card">
-          <div class="project-thumb">
-            <img src="imgs/tinkercad.png" alt="Arduino Project">
-            <span class="proj-lang">Arduino</span>
-          </div>
-          <div class="project-body">
-            <h5 class="project-title">Unfinished Smart Segregator</h5>
-            <p class="project-desc">An incomplete smart waste segregation project using Arduino and various sensors to classify waste.</p>
-            <div class="project-tags"><span class="tag">Arduino</span></div>
-            <div class="project-links">
-              <a href="https://github.com/mikkei-chester/ARDUINO-PROJECTS_COMP/blob/main/UNFINISHED_SMART_SEGREGATOR_PROJ/UNFINISHED_SMART_SEGREGATOR.ino" target="_blank" class="btn-proj btn-proj-fill">View Project</a>
-              <a href="https://github.com/mikkei-chester/ARDUINO-PROJECTS_COMP/tree/main/UNFINISHED_SMART_SEGREGATOR_PROJ" target="_blank" class="btn-proj btn-proj-outline">GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="divider" />
-
-<!-- Contact Section -->
-<section id="contact">
-  <div class="container px-4 px-lg-5">
-    <div class="row">
-      <div class="col-12 mb-4" data-aos="fade-up">
-        <p class="section-label">Contact</p>
-        <h2 class="section-title">Let's work together.</h2>
-        <p class="section-sub">Have a project in mind, a question, or just want to say hi? Feel free to reach out!</p>
-      </div>
-    </div>
-
-    <div class="row g-4 align-items-start">
-      <!-- Contact links -->
-      <div class="col-12 col-lg-5" data-aos="fade-right">
-        <div class="contact-grid">
-          <a href="mailto:dumail.mikechester@dnsc.edu.ph" class="contact-card">
-            <div class="contact-icon">✉️</div>
-            <div class="contact-text">
-              <div class="contact-label">Educational Email</div>
-              <div class="contact-value">dumail.mikechester@dnsc.edu.ph</div>
-            </div>
-          </a>
-          <a href="mailto:mikeechester06@gmail.com" class="contact-card">
-            <div class="contact-icon">✉️</div>
-            <div class="contact-text">
-              <div class="contact-label">Personal Email</div>
-              <div class="contact-value">mikeechester06@gmail.com</div>
-            </div>
-          </a>
-          <a href="https://github.com/mikkei-chester" target="_blank" class="contact-card">
-            <div class="contact-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </div>
-            <div class="contact-text">
-              <div class="contact-label">GitHub</div>
-              <div class="contact-value">mikkei-chester</div>
-            </div>
-          </a>
-          <a href="tel:+639059051606" class="contact-card">
-            <div class="contact-icon">📱</div>
-            <div class="contact-text">
-              <div class="contact-label">Phone</div>
-              <div class="contact-value">+63 905 905 1606</div>
-            </div>
-          </a>
-        </div>
-      </div>
-
-      <!-- Contact form -->
-      <div class="col-12 col-lg-7" data-aos="fade-left">
-        <form onsubmit="handleForm(event)" class="d-flex flex-column gap-3">
-          <div class="row g-3">
-            <div class="col-12 col-sm-6">
-              <input type="text" class="form-control-custom" placeholder="Your Name" required />
-            </div>
-            <div class="col-12 col-sm-6">
-              <input type="email" class="form-control-custom" placeholder="Email Address" required />
-            </div>
-          </div>
-          <input type="text" class="form-control-custom" placeholder="Subject" />
-          <textarea class="form-control-custom" placeholder="Your message…" required></textarea>
-          <button type="submit" class="btn-send">Send Message →</button>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer>
-  <div class="container px-4">
-    <p>Built from <span class="fw-bold">10 <em class="fs-6">RedBull </em> Drinks</span> by <strong style="color:var(--text)">Mike</strong> · 2026</p>
-  </div>
-</footer>
-
-<!-- Scripts -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-<script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>

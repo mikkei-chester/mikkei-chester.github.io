@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="280" viewBox="0 0 240 280">
+  <defs>
+    <linearGradient id="compBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#69b1ff"/>
+      <stop offset="50%" stop-color="#2874d8"/>
+      <stop offset="100%" stop-color="#194e9e"/>
+    </linearGradient>
+    <linearGradient id="compYel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe27a"/>
+      <stop offset="55%" stop-color="#f7c948"/>
+      <stop offset="100%" stop-color="#d4981e"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2f4f8"/>
+      <stop offset="50%" stop-color="#b8c1d0"/>
+      <stop offset="100%" stop-color="#7c8799"/>
+    </linearGradient>
+    <filter id="cSh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#10213d" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#cSh)">
+    <!-- Top handle pin -->
+    <rect x="111" y="18" width="18" height="36" rx="8" fill="url(#metal)"/>
+    <!-- Left leg (needle) -->
+    <path d="M 110 74 L 58 228 L 72 232 L 122 80 Z" fill="url(#compBlue)" stroke="#1b53a2" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M 61 229 L 52 258 L 69 232 Z" fill="url(#metal)"/>
+    <!-- Right leg (pencil holder) -->
+    <path d="M 130 74 L 182 222 L 166 228 L 118 80 Z" fill="url(#compYel)" stroke="#c78b18" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Attached mini yellow pencil -->
+    <g transform="translate(174, 210) rotate(-18)">
+      <rect x="-8" y="-36" width="16" height="62" rx="4" fill="url(#compYel)"/>
+      <polygon points="-8,26 8,26 0,44" fill="#f2d2a9"/>
+      <polygon points="-3,37 3,37 0,44" fill="#2c3340"/>
+      <rect x="-10" y="-12" width="20" height="14" rx="5" fill="url(#compBlue)"/>
+    </g>
+    <!-- Center hinge wheel -->
+    <circle cx="120" cy="68" r="24" fill="url(#compBlue)"/>
+    <circle cx="120" cy="68" r="14" fill="url(#compYel)"/>
+    <circle cx="120" cy="68" r="6" fill="url(#metal)"/>
+  </g>
+</svg>

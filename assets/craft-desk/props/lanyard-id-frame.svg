@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="440" viewBox="0 0 320 440">
+  <defs>
+    <linearGradient id="idYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe275"/>
+      <stop offset="50%" stop-color="#f7c948"/>
+      <stop offset="100%" stop-color="#dfa224"/>
+    </linearGradient>
+    <linearGradient id="strapGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e5b130"/>
+      <stop offset="50%" stop-color="#ffd966"/>
+      <stop offset="100%" stop-color="#d49c1f"/>
+    </linearGradient>
+    <linearGradient id="claspMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#c9d2e0"/>
+      <stop offset="100%" stop-color="#8b96a8"/>
+    </linearGradient>
+    <filter id="idSh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#1d2b40" flood-opacity="0.22"/>
+    </filter>
+    <!-- Cutout mask so the photo window is 100% transparent -->
+    <mask id="windowCutout">
+      <rect width="320" height="440" fill="white"/>
+      <rect x="44" y="136" width="232" height="256" rx="14" fill="black"/>
+    </mask>
+  </defs>
+  <!-- Lanyard strap -->
+  <rect x="136" y="0" width="48" height="86" rx="6" fill="url(#strapGrad)"/>
+  <line x1="144" y1="0" x2="144" y2="86" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="176" y1="0" x2="176" y2="86" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- Silver clasp -->
+  <rect x="132" y="70" width="56" height="22" rx="7" fill="url(#claspMetal)" filter="url(#idSh)"/>
+  <rect x="148" y="88" width="24" height="28" rx="6" fill="url(#claspMetal)"/>
+  <!-- Outer yellow badge holder frame with transparent photo window -->
+  <g mask="url(#windowCutout)" filter="url(#idSh)">
+    <rect x="20" y="96" width="280" height="324" rx="28" fill="url(#idYellow)"/>
+    <rect x="24" y="100" width="272" height="316" rx="25" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="3"/>
+    <!-- Top slot cutout -->
+    <rect x="122" y="110" width="76" height="12" rx="6" fill="#d4971c"/>
+  </g>
+  <!-- Inner white photo border trim -->
+  <rect x="42" y="134" width="236" height="260" rx="15" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.9"/>
+</svg>
