@@ -11,6 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=DotGothic16&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <!-- optional motion layer: delete these two lines to switch all animation off -->
+  <link rel="stylesheet" href="motion.css" />
+  <script src="motion.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,7 +33,7 @@
          ===================================================================== -->
     <section class="band band-hero" id="top" aria-labelledby="heroTitle">
       <div class="mat mat-hero">
-        <img class="prop prop-keyboard" src="assets/craft-desk/props/keyboard-top.png" alt="" aria-hidden="true" />
+        <img class="prop prop-keyboard" src="assets/craft-desk/props/keyboard-top-clean.png" alt="" aria-hidden="true" />
         <img class="prop prop-triangle" src="assets/craft-desk/props/yellow-triangle-ruler.png" alt="" aria-hidden="true" />
         <img class="prop prop-ruler" src="assets/craft-desk/props/blue-ruler.svg" alt="" aria-hidden="true" />
         <img class="prop prop-compass" src="assets/craft-desk/props/drafting-compass.svg" alt="" aria-hidden="true" />
@@ -79,7 +82,7 @@
           <span class="meta-pill"><small>Name</small><span>Mike Chester Dumail</span></span>
           <a class="meta-pill" href="https://github.com/mikkei-chester" target="_blank" rel="noopener noreferrer"><small>GitHub</small><span>mikkei-chester</span></a>
           <a class="meta-pill" href="tel:+639059051606"><small>Phone</small><span>+63 905 905 1606</span></a>
-          <button type="button" class="meta-pill" data-copy="mikeechester06@gmail.com"><small>Email · copy</small><span class="copy-label">mikeechester06@gmail.com</span></button>
+          <button type="button" class="meta-pill is-wide" data-copy="mikeechester06@gmail.com"><small>Email · copy</small><span class="copy-label">mikeechester06@gmail.com</span></button>
           <a class="meta-pill" href="Mike_Chester_Dumail_Resume.pdf" download><small>Resume</small><span>Download PDF ↓</span></a>
         </div>
       </div>
@@ -126,7 +129,7 @@
                       <li>
                         <span class="tl-date">2025 — Present</span>
                         <span class="tl-tag">BSIT 2nd Year</span>
-                        <p><strong>Davao del Norte State College.</strong> President's Lister (1.34 GWA) and <strong>SASS President</strong>. Co-developing BloodLink, shipping Sarry, and authoring the 2026 PetSim RPG paper.</p>
+                        <p><strong>Davao del Norte State College.</strong> President's Lister (1.34 GWA) and <strong>SASS President</strong>. Wrote the PetSim RPG research paper in my 1st year (2025), then co-developed BloodLink and shipped Sarry.</p>
                       </li>
                       <li>
                         <span class="tl-date">2023 — 2025</span>
@@ -198,7 +201,7 @@
          ===================================================================== -->
     <section class="band band-work" id="work" aria-labelledby="workTitle">
       <div class="mat mat-work">
-        <img class="prop prop-keyboard prop-keyboard-2" src="assets/craft-desk/props/keyboard-top.png" alt="" aria-hidden="true" />
+        <img class="prop prop-keyboard prop-keyboard-2" src="assets/craft-desk/props/keyboard-top-clean.png" alt="" aria-hidden="true" />
         <img class="prop prop-ruler-2" src="assets/craft-desk/props/blue-ruler.svg" alt="" aria-hidden="true" />
         <img class="prop prop-triangle-2" src="assets/craft-desk/props/yellow-triangle-ruler.png" alt="" aria-hidden="true" />
         <img class="prop prop-compass-2" src="assets/craft-desk/props/drafting-compass.svg" alt="" aria-hidden="true" />
@@ -229,23 +232,27 @@
             </button>
           </li>
           <li class="card-slot">
-            <button type="button" class="card" data-pid="civicpatrol" aria-label="Open case study: CivicPatrol">
+            <button type="button" class="card is-restyle" data-pid="civicpatrol" aria-label="Open case study: CivicPatrol (UI restyle, with before and after)">
               <span class="card-paper" aria-hidden="true"></span>
               <img class="card-clip" src="assets/craft-desk/props/pink-binder-clip.png" alt="" aria-hidden="true" />
+              <span class="card-restyle" aria-hidden="true">UI RESTYLE</span>
+              <span class="card-before" aria-hidden="true"><img src="imgs/civicpatrol-before.jpg" alt="" loading="lazy" /><b>BEFORE</b></span>
               <span class="card-shot"><img src="imgs/civicpatrol.png" alt="" loading="lazy" /></span>
               <span class="card-num">03</span>
               <span class="card-title">CivicPatrol</span>
-              <span class="card-sub">Panabo hazard tracker · UI restyle</span>
+              <span class="card-sub">Panabo hazard tracker · original → restyled</span>
             </button>
           </li>
           <li class="card-slot">
-            <button type="button" class="card" data-pid="flow" aria-label="Open case study: Flow">
+            <button type="button" class="card is-restyle" data-pid="flow" aria-label="Open case study: Flow (UI restyle, with before and after)">
               <span class="card-paper" aria-hidden="true"></span>
               <img class="card-clip" src="assets/craft-desk/props/pink-binder-clip.png" alt="" aria-hidden="true" />
+              <span class="card-restyle" aria-hidden="true">UI RESTYLE</span>
+              <span class="card-before" aria-hidden="true"><img src="imgs/flow-before.jpg" alt="" loading="lazy" /><b>BEFORE</b></span>
               <span class="card-shot"><img src="imgs/flow.png" alt="" loading="lazy" /></span>
               <span class="card-num">04</span>
               <span class="card-title">Flow</span>
-              <span class="card-sub">Peso-first budget tracker · UI restyle</span>
+              <span class="card-sub">Peso-first budget tracker · original → restyled</span>
             </button>
           </li>
         </ol>
@@ -276,7 +283,7 @@
         <footer class="meta-bar meta-bar-foot" aria-label="Footer contact details">
           <span class="meta-role">Let's build your next site</span>
           <a class="meta-pill" href="mailto:mikeechester06@gmail.com?subject=Website%20%2F%20UI%20Project%20Inquiry"><small>Start a project</small><span>Send an email ↗</span></a>
-          <button type="button" class="meta-pill" data-copy="mikeechester06@gmail.com"><small>Email · copy</small><span class="copy-label">mikeechester06@gmail.com</span></button>
+          <button type="button" class="meta-pill is-wide" data-copy="mikeechester06@gmail.com"><small>Email · copy</small><span class="copy-label">mikeechester06@gmail.com</span></button>
           <a class="meta-pill" href="https://github.com/mikkei-chester" target="_blank" rel="noopener noreferrer"><small>GitHub</small><span>mikkei-chester</span></a>
           <span class="meta-pill"><small>Local time</small><span id="footClock">Panabo City, PH</span></span>
           <a class="meta-pill" href="Mike_Chester_Dumail_Resume.pdf" download><small>Resume</small><span>Download PDF ↓</span></a>
